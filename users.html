@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YujiChat Users</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.users-container{
+  max-width: 420px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:15px;
+}
+
+#userList{
+  list-style:none;
+  padding:0;
+}
+
+#userList li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:10px;
+  border-radius:12px;
+  border-bottom:1px solid #eee;
+  cursor:pointer;
+  transition:.3s;
+}
+
+#userList li:hover{
+  background:#f3f5ff;
+}
+
+.avatar{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+.status{
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<div class="users-container">
+
+  <div class="header">
+    <h2>YujiChat Users</h2>
+    <button id="logoutBtn" class="secondary-btn">Logout</button>
+  </div>
+
+  <ul id="userList"></ul>
+
+</div>
+
+<script type="module" src="js/users.js"></script>
+</body>
+</html>
